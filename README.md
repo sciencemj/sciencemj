@@ -16,7 +16,6 @@ Currently interested in **DevOps, MLOps, and LLMOps** — serving, deployment, a
 |---|---|---|
 | [**LCC Review Sentiment Cluster**](https://github.com/sciencemj/LCC_Review_Sentiment_Cluster) | Prioritized high-intensity, low-cost airline complaint fixes. | [Report](https://sciencemj.github.io/LCC_Review_Sentiment_Cluster/report.html) |
 | [**Steam Review**](https://github.com/sciencemj/steam-review) | Separated loud complaints from complaints that actually drive churn. | [Report](https://sciencemj.github.io/steam-review/index.html) |
-| [**ConflictDynamics**](https://github.com/SeoyeonKoh/ConflictDynamics) | Co-built an LLM multi-agent office simulator where memory and shifting relationships drive conflict, with a Phaser replay viewer. | Collab |
 
 <details>
 <summary><b>More projects</b></summary>
@@ -31,6 +30,13 @@ Currently interested in **DevOps, MLOps, and LLMOps** — serving, deployment, a
 All projects → [sciencemj.github.io/projects.html](https://sciencemj.github.io/projects.html)
 
 </details>
+
+#### KUBIG · Korea University Big Data Club
+
+| Project | What it does | |
+|---|---|---|
+| [**ConflictDynamics**](https://github.com/SeoyeonKoh/ConflictDynamics) | Co-built an LLM multi-agent office simulator where memory and shifting relationships drive conflict, with a Phaser replay viewer. | Collab |
+| [**Financial News RAG**](https://github.com/sciencemj/kr_news_rag) | Co-built a Korean financial-news RAG with BGE-M3 + BM25 hybrid retrieval, cited answers and a Streamlit demo; hybrid raised Hit@1 from 0.78 to 0.90 on a 50-question paired eval. | Team of 4 |
 
 #### Recent writing
 
