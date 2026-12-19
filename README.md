@@ -10,7 +10,26 @@ Currently interested in **DevOps, MLOps, and LLMOps** — serving, deployment, a
 
 ---
 
-#### Featured work
+#### AI & LLM
+
+| Project | What it does | |
+|---|---|---|
+| [**moe-compress**](https://github.com/sciencemj/moe-compress) | Prunes routed experts in Qwen1.5-MoE (MLX) by usage, gate-weighted usage or REAP scores, and checks the pruned model against the original with GSM8K accuracy, KL and MMLU. | In progress |
+| [**LLM Serving Benchmark**](https://github.com/sciencemj/llm-serving-research) | Benchmarked vLLM, SGLang, llama.cpp and HF transformers serving Qwen3-8B on one L4 with a custom asyncio load generator; at 32 concurrent users vLLM reached 354.7 tok/s vs 14.8 for HF. | [Report (KO)](https://github.com/sciencemj/llm-serving-research/blob/main/docs/blog/report_ko.md) |
+| [**llm-distillation**](https://github.com/sciencemj/llm-distillation) | LoRA-tuned Qwen2.5-Coder-3B on Codeforces solution traces with Unsloth; validation loss 1.48 → 0.94 (perplexity 4.40 → 2.56) against the base model. | [Adapter](https://huggingface.co/sciencemj/qwen2.5-coder-3b-codeforces-lora) |
+| [**tinyLLM**](https://github.com/sciencemj/tinyLLM) | Pretrained a 29.6M-parameter chat model from scratch in 3 hours on one RTX 3060 Ti. | |
+| [**moeviz**](https://github.com/sciencemj/MoE-visualize) | Live viewer that shows which experts each token routes through in OLMoE-1B-7B (MLX), with saved, replayable traces. | |
+
+<details>
+<summary><b>More AI projects</b></summary>
+
+- [**Transformer from Scratch**](https://github.com/sciencemj/transformer-from-scratch) — Built a transformer from torch primitives, tested by the properties the paper relies on.
+- [**PetVision**](https://github.com/sciencemj/petvision) — Built ResNet and ResNeXt from scratch and compared them parameter-matched on Oxford-IIIT Pet across three GPUs; ResNeXt trained 2.33× slower on average.
+- [**llm-vil**](https://github.com/sciencemj/llm-vil) — An LLM-driven pixel-art village where five agents with memory, reflection and relationships live out their days.
+
+</details>
+
+#### Data analysis
 
 | Project | What it does | |
 |---|---|---|
@@ -20,9 +39,7 @@ Currently interested in **DevOps, MLOps, and LLMOps** — serving, deployment, a
 <details>
 <summary><b>More projects</b></summary>
 
-- [**tinyLLM**](https://github.com/sciencemj/tinyLLM) — Pretrained a 29.6M-parameter chat model from scratch in 3 hours on one RTX 3060 Ti.
 - [**Toronto Airbnb Pricing**](https://github.com/sciencemj/toronto-airbnb-pricing) — Compared what listing features are worth in Toronto's short-term and monthly Airbnb markets. ([Report](https://sciencemj.github.io/toronto-airbnb-pricing/report.html))
-- [**Transformer from Scratch**](https://github.com/sciencemj/transformer-from-scratch) — Built a transformer from torch primitives, tested by the properties the paper relies on.
 - [**deeptool**](https://github.com/sciencemj/deeptool) — A thin helper library for handling PyTorch models object-oriented-style in Jupyter. ([Docs](https://sciencemj.github.io/deeptool/en))
 - [**Seoul Bike Analysis**](https://github.com/sciencemj/seoul-bike-analysis) — Mapped station-level demand and supply gaps across Seoul.
 - [**argos**](https://github.com/sciencemj/argos) — A local-first macOS desk where chat messages become tasks, events and notes for AI agents.
