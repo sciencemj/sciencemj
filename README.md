@@ -53,7 +53,7 @@ All projects → [sciencemj.github.io/projects.html](https://sciencemj.github.io
 | Project | What it does | |
 |---|---|---|
 | [**ConflictDynamics**](https://github.com/SeoyeonKoh/ConflictDynamics) | Co-built an LLM multi-agent office simulator where memory and shifting relationships drive conflict, with a Phaser replay viewer. | Collab |
-| [**Financial News RAG**](https://github.com/sciencemj/kr_news_rag) | Co-built a Korean financial-news RAG with BGE-M3 + BM25 hybrid retrieval, cited answers and a Streamlit demo; hybrid raised Hit@1 from 0.78 to 0.90 on a 50-question paired eval. | Team of 4 |
+| [**Financial News RAG**](https://github.com/sciencemj/kr_news_rag) | Co-built a Korean financial-news RAG with BGE-M3 + BM25 hybrid retrieval, cited answers and a Streamlit demo; hybrid raised Hit@1 from 0.78 to 0.90 on a 50-question paired eval. | Collab |
 
 #### Recent writing
 
