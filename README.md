@@ -4,7 +4,7 @@ Business × Computer Science · Korea University · Seoul (KST)
 
 I study Business and Computer Science at Korea University. I work across everything from data analysis to ML and LLMs.
 
-Currently interested in **DevOps, MLOps, and LLMOps** — serving, deployment, and operating models reliably.
+Currently interested in **LLM optimization** — quantization and inference techniques that make models faster and lighter to run.
 
 **[Portfolio](https://sciencemj.github.io/)** · **[Writing](https://sciencemj.github.io/writing.html)** · **[LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EC%A4%80-%EB%B0%95-438b08420/)** · **[Contact](https://sciencemj.github.io/contact.html)**
 
@@ -73,4 +73,4 @@ All projects → [sciencemj.github.io/projects.html](https://sciencemj.github.io
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-data analysis · NLP · deep learning · LLM serving · MLOps
+data analysis · NLP · deep learning · LLM serving · LLM optimization
