@@ -4,7 +4,7 @@ Business × Computer Science · Korea University · Seoul (KST)
 
 I study Business and Computer Science at Korea University. I work across everything from data analysis to ML and LLMs.
 
-Currently interested in **LLM optimization** — quantization and inference techniques that make models faster and lighter to run.
+Currently interested in **LLM optimization** — inference techniques that make models faster and lighter to run.
 
 **[Portfolio](https://sciencemj.github.io/)** · **[Writing](https://sciencemj.github.io/writing.html)** · **[LinkedIn](https://www.linkedin.com/in/%EB%AF%BC%EC%A4%80-%EB%B0%95-438b08420/)** · **[Contact](https://sciencemj.github.io/contact.html)**
 
