@@ -14,6 +14,8 @@ Currently interested in **LLM optimization** — quantization and inference tech
 
 | Project | What it does | |
 |---|---|---|
+| [**dotori**](https://github.com/sciencemj/dotori) | Runs Qwen4-35B-A3B (31 GB in 4-bit) on an Apple Silicon Mac in about 7.2 GB of memory at 20–28 tok/s, by keeping the MoE experts on the SSD and only the recently used ones in memory. | [Model](https://huggingface.co/sciencemj/Qwen4-35B-A3B-4bit-on-ssd) |
+| [**argos**](https://github.com/sciencemj/argos) | A local-first macOS desk for school and side projects, where chat messages become tasks, events and notes, and AI agents work in the same place through built-in tools and an MCP server. | [Site](https://sciencemj.github.io/argos/) |
 | [**moe-compress**](https://github.com/sciencemj/moe-compress) | Prunes routed experts in Qwen1.5-MoE (MLX) by usage, gate-weighted usage or REAP scores, and checks the pruned model against the original with GSM8K accuracy, KL and MMLU. | In progress |
 | [**LLM Serving Benchmark**](https://github.com/sciencemj/llm-serving-research) | Benchmarked vLLM, SGLang, llama.cpp and HF transformers serving Qwen3-8B on one L4 with a custom asyncio load generator; at 32 concurrent users vLLM reached 354.7 tok/s vs 14.8 for HF. | [Report (KO)](https://github.com/sciencemj/llm-serving-research/blob/main/docs/blog/report_ko.md) |
 | [**llm-distillation**](https://github.com/sciencemj/llm-distillation) | LoRA-tuned Qwen2.5-Coder-3B on Codeforces solution traces with Unsloth; validation loss 1.48 → 0.94 (perplexity 4.40 → 2.56) against the base model. | [Adapter](https://huggingface.co/sciencemj/qwen2.5-coder-3b-codeforces-lora) |
@@ -42,7 +44,6 @@ Currently interested in **LLM optimization** — quantization and inference tech
 - [**Toronto Airbnb Pricing**](https://github.com/sciencemj/toronto-airbnb-pricing) — Compared what listing features are worth in Toronto's short-term and monthly Airbnb markets. ([Report](https://sciencemj.github.io/toronto-airbnb-pricing/report.html))
 - [**deeptool**](https://github.com/sciencemj/deeptool) — A thin helper library for handling PyTorch models object-oriented-style in Jupyter. ([Docs](https://sciencemj.github.io/deeptool/en))
 - [**Seoul Bike Analysis**](https://github.com/sciencemj/seoul-bike-analysis) — Mapped station-level demand and supply gaps across Seoul.
-- [**argos**](https://github.com/sciencemj/argos) — A local-first macOS desk where chat messages become tasks, events and notes for AI agents.
 
 All projects → [sciencemj.github.io/projects.html](https://sciencemj.github.io/projects.html)
 
